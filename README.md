@@ -3,13 +3,13 @@ About inference-server-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/inference-server-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/jpmorganchase/inference-server
+Home: https://github.com/faph/inference-server
 
 Package license: Apache-2.0
 
 Summary: Deploy your AI/ML model to Amazon SageMaker for Real-Time Inference and Batch Transform using your own Docker container image.
 
-Development: https://github.com/jpmorganchase/inference-server
+Development: https://github.com/faph/inference-server
 
 Documentation: https://inference-server.readthedocs.io
 
