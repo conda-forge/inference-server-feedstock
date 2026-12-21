@@ -12,7 +12,7 @@ source:
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 0
+  number: 1
 
 requirements:
   host:
@@ -27,7 +27,7 @@ requirements:
     - codetiming >=1.4,<2.dev0
     - orjson >=3.0,<4.dev0
     - pluggy >=1.0,<2.dev0
-    - werkzeug >=2.0,<3.dev0
+    - werkzeug >=3.0,<4.dev0
 
 test:
   imports:
